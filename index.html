@@ -1,0 +1,384 @@
+ 
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Surya Ashari - Mahasiswa Hukum UBP Karawang dan profesional PT Isuzu Astra Motor Indonesia.">
+<title>Surya Ashari | Personal Profile</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+ --bg:#091321;
+ --panel:#101f32;
+ --gold:#d7b77a;
+ --white:#f5f2eb;
+ --muted:#aab5c4;
+ --line:rgba(255,255,255,.12);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ background:var(--bg);
+ color:var(--white);
+ font-family:'DM Sans',sans-serif;
+ line-height:1.7;
+}
+a{text-decoration:none;color:inherit}
+.container{width:90%;max-width:1150px;margin:auto}
+
+/* NAVIGATION */
+header{
+ position:fixed;top:0;width:100%;z-index:100;
+ background:rgba(9,19,33,.93);
+ backdrop-filter:blur(15px);
+ border-bottom:1px solid var(--line);
+}
+nav{
+ height:76px;display:flex;
+ justify-content:space-between;align-items:center;
+}
+.logo{font-weight:700;letter-spacing:3px}
+.logo span{color:var(--gold)}
+.nav-links{display:flex;gap:28px}
+.nav-links a{font-size:13px;color:var(--muted);transition:.3s}
+.nav-links a:hover{color:var(--gold)}
+
+/* HERO */
+.hero{
+ min-height:100vh;
+ display:grid;
+ grid-template-columns:1.1fr .9fr;
+ align-items:center;gap:60px;
+ padding-top:100px;
+}
+.tag{
+ color:var(--gold);letter-spacing:4px;
+ text-transform:uppercase;font-size:11px;
+ font-weight:700;
+}
+h1{
+ font-family:'Playfair Display',serif;
+ font-size:clamp(55px,8vw,100px);
+ line-height:1.05;margin:22px 0;
+}
+h1 span{color:var(--gold)}
+.hero p{color:var(--muted);max-width:570px;font-size:16px}
+.buttons{display:flex;gap:15px;margin-top:32px;flex-wrap:wrap}
+.btn{
+ padding:13px 24px;border:1px solid var(--gold);
+ font-size:13px;font-weight:700;
+ transition:.3s;display:inline-block;
+}
+.btn.primary{background:var(--gold);color:#101722}
+.btn:hover{transform:translateY(-4px);opacity:.85}
+.photo-frame{
+ height:500px;max-width:420px;width:100%;
+ margin:auto;padding:10px;
+ border:1px solid var(--gold);
+ border-radius:190px 190px 8px 8px;
+ position:relative;
+ background:var(--panel);
+}
+.photo-frame img{
+ width:100%;height:100%;object-fit:cover;
+ border-radius:180px 180px 4px 4px;
+}
+.photo-caption{
+ position:absolute;bottom:20px;left:0;width:100%;
+ text-align:center;color:white;
+ text-shadow:0 2px 8px black;
+ font-size:12px;
+}
+
+/* GENERAL SECTIONS */
+section{padding:105px 0;border-top:1px solid var(--line)}
+.section-title{margin-bottom:42px}
+.section-title h2{
+ font:600 clamp(35px,5vw,55px)/1.2 'Playfair Display',serif;
+ margin:12px 0;
+}
+.section-title p{color:var(--muted);max-width:650px}
+.grid{
+ display:grid;grid-template-columns:repeat(2,1fr);gap:20px
+}
+.card{
+ padding:30px;background:var(--panel);
+ border:1px solid var(--line);
+ transition:.3s;border-radius:5px;
+}
+.card:hover{border-color:var(--gold);transform:translateY(-4px)}
+.card h3{color:var(--gold);margin-bottom:12px}
+.card p{color:var(--muted);font-size:14px}
+
+/* JOURNEY */
+.journey{
+ display:grid;grid-template-columns:1fr 1fr;gap:20px
+}
+.journey .card{border-left:2px solid var(--gold)}
+
+/* SOCIAL */
+.social-grid{
+ display:grid;grid-template-columns:repeat(3,1fr);gap:15px
+}
+.social{
+ display:flex;justify-content:space-between;
+ align-items:center;background:var(--panel);
+ padding:23px;border:1px solid var(--line);
+ transition:.3s;
+}
+.social:hover{border-color:var(--gold);transform:translateY(-4px)}
+.social b{font-size:15px}
+.social small{display:block;color:var(--muted);font-size:11px}
+.arrow{color:var(--gold);font-size:22px}
+
+/* CONTACT */
+.contact-box{
+ background:linear-gradient(135deg,#182b42,#101a2a);
+ border:1px solid var(--gold);
+ padding:45px;border-radius:5px;
+ display:flex;justify-content:space-between;
+ align-items:center;gap:25px;
+}
+.contact-box p{color:var(--muted);max-width:600px}
+footer{
+ padding:30px 0;border-top:1px solid var(--line);
+ color:var(--muted);font-size:12px;
+}
+.footer-content{
+ display:flex;justify-content:space-between;gap:15px;
+ flex-wrap:wrap;
+}
+.gold{color:var(--gold)}
+
+@media(max-width:750px){
+ .hero{grid-template-columns:1fr;padding-top:140px;gap:40px}
+ .photo-frame{height:420px;max-width:350px}
+ .nav-links{gap:12px}
+ .nav-links a{font-size:11px}
+ .grid,.journey{grid-template-columns:1fr}
+ .social-grid{grid-template-columns:1fr 1fr}
+ .contact-box{display:block;padding:30px}
+ .contact-box .btn{margin-top:20px}
+}
+@media(max-width:430px){
+ .social-grid{grid-template-columns:1fr}
+ .nav-links{gap:9px}
+ .nav-links a{font-size:10px}
+ .logo{font-size:12px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="container">
+  <nav>
+   <a href="#home" class="logo">SURYA <span>ASHARI.</span></a>
+   <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#journey">Journey</a>
+    <a href="#social">Social</a>
+    <a href="#contact">Contact</a>
+   </div>
+  </nav>
+ </div>
+</header>
+
+<main>
+<div class="container">
+
+<!-- HERO -->
+<div class="hero" id="home">
+ <div>
+  <div class="tag">PERSONAL PROFILE / INDONESIA</div>
+  <h1>Surya<br><span>Ashari.</span></h1>
+  <p>
+   Mahasiswa S1 Ilmu Hukum Universitas Buana Perjuangan
+   Karawang dan profesional di PT Isuzu Astra Motor Indonesia.
+   Terus belajar, berkembang, dan membangun masa depan
+   melalui pendidikan serta pengalaman.
+  </p>
+  <div class="buttons">
+   <a href="#about" class="btn primary">DISCOVER MORE ↗</a>
+   <a href="#contact" class="btn">CONTACT ME</a>
+  </div>
+ </div>
+
+ <div class="photo-frame">
+  <img src="logo.png" alt="Foto profil Surya Ashari">
+  <div class="photo-caption">SURYA ASHARI · PERSONAL IDENTITY</div>
+ </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+ <div class="section-title">
+  <div class="tag">01 / ABOUT ME</div>
+  <h2>Get To Know Me.</h2>
+  <p>
+   Mengenal lebih dekat perjalanan, pendidikan,
+   pekerjaan, dan prinsip hidup saya.
+  </p>
+ </div>
+
+ <div class="grid">
+  <div class="card">
+   <h3>Academic Background</h3>
+   <p>
+    Mahasiswa S1 Ilmu Hukum di Universitas Buana
+    Perjuangan Karawang. Memiliki ketertarikan
+    terhadap ilmu hukum, keadilan, dan kehidupan sosial.
+   </p>
+  </div>
+
+  <div class="card">
+   <h3>Professional Experience</h3>
+   <p>
+    Bekerja di PT Isuzu Astra Motor Indonesia.
+    Terus mengembangkan kedisiplinan, tanggung jawab,
+    kerja sama, dan profesionalisme.
+   </p>
+  </div>
+
+  <div class="card">
+   <h3>Personal Values</h3>
+   <p>
+    Integritas, konsistensi, tanggung jawab,
+    menghargai proses, dan semangat untuk terus belajar.
+   </p>
+  </div>
+
+  <div class="card">
+   <h3>My Vision</h3>
+   <p>
+    Menjadi pribadi yang berpengetahuan luas,
+    profesional, berintegritas, dan memberikan
+    kontribusi positif bagi lingkungan sekitar.
+   </p>
+  </div>
+ </div>
+</section>
+
+<!-- JOURNEY -->
+<section id="journey">
+ <div class="section-title">
+  <div class="tag">02 / MY JOURNEY</div>
+  <h2>Education & Career.</h2>
+  <p>Dua perjalanan yang menjadi bagian dari perkembangan diri saya.</p>
+ </div>
+
+ <div class="journey">
+  <div class="card">
+   <h3>Universitas Buana Perjuangan Karawang</h3>
+   <p>
+    <strong>S1 Ilmu Hukum</strong><br><br>
+    Menempuh pendidikan hukum dan memperluas
+    pemahaman mengenai aturan, keadilan,
+    serta dinamika masyarakat.
+   </p>
+  </div>
+
+  <div class="card">
+   <h3>PT Isuzu Astra Motor Indonesia</h3>
+   <p>
+    <strong>Professional Career</strong><br><br>
+    Membangun pengalaman profesional,
+    tanggung jawab, kedisiplinan,
+    dan kemampuan bekerja dalam lingkungan industri.
+   </p>
+  </div>
+ </div>
+</section>
+
+<!-- SOCIAL MEDIA -->
+<section id="social">
+ <div class="section-title">
+  <div class="tag">03 / CONNECT WITH ME</div>
+  <h2>Find Me Online.</h2>
+  <p>
+   Temukan saya melalui berbagai platform digital
+   untuk bertukar informasi, gagasan, dan pengalaman.
+  </p>
+ </div>
+
+ <div class="social-grid">
+
+  <a class="social" href="https://www.instagram.com/s_asharilbz/" target="_blank" rel="noopener">
+   <div><b>Instagram</b><small>@s_asharilbz</small></div>
+   <span class="arrow">↗</span>
+  </a>
+
+  <a class="social" href="https://www.tiktok.com/@asharilbz" target="_blank" rel="noopener">
+   <div><b>TikTok</b><small>@asharilbz</small></div>
+   <span class="arrow">↗</span>
+  </a>
+
+  <a class="social" href="https://www.linkedin.com/in/surya-ashari-lubis-17a412326/" target="_blank" rel="noopener">
+   <div><b>LinkedIn</b><small>Professional Profile</small></div>
+   <span class="arrow">↗</span>
+  </a>
+
+  <a class="social" href="https://ubpkarawang.academia.edu/SuryaAshari" target="_blank" rel="noopener">
+   <div><b>Academia</b><small>Academic Profile</small></div>
+   <span class="arrow">↗</span>
+  </a>
+
+  <a class="social" href="https://open.spotify.com/user/316bn57jfqqtujhhnvk2co56zvne" target="_blank" rel="noopener">
+   <div><b>Spotify</b><small>Music & Playlist</small></div>
+   <span class="arrow">↗</span>
+  </a>
+
+  <a class="social" href="mailto:suryaashari.21@gmail.com">
+   <div><b>Email</b><small>Send Me A Message</small></div>
+   <span class="arrow">↗</span>
+  </a>
+
+ </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+ <div class="contact-box">
+  <div>
+   <div class="tag">04 / GET IN TOUCH</div>
+   <h2 style="font-family:'Playfair Display';font-size:38px;margin:12px 0">
+   Contact me on WhatsApp.
+   </h2>
+   <p>
+    Terbuka untuk bertukar pikiran, membangun relasi,
+    berkolaborasi, dan menjalin komunikasi profesional.
+   </p>
+   <p style="margin-top:12px">
+    Email: suryaashari.21@gmail.com
+   </p>
+  </div>
+
+  <a class="btn primary"
+     href="https://wa.me/6281288366833"
+     target="_blank" rel="noopener">
+     MESSAGE ME ↗
+  </a>
+ </div>
+</section>
+
+</div>
+</main>
+
+<footer>
+ <div class="container footer-content">
+  <span>© <span id="year"></span> <span class="gold">SURYA ASHARI</span></span>
+  <span>PERSONAL WEBSITE · ALL RIGHTS RESERVED</span>
+ </div>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+new Date().getFullYear();
+</script>
+
+</body>
+</html>
